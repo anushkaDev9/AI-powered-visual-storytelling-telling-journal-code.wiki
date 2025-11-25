@@ -6,17 +6,23 @@ Welcome to the AI-powered-visual-storytelling-telling-journal-code wiki!
 ## part 1 
 ### **Chosen database** 
 Service: Firebase → Cloud Firestore <br/>
-### **Structure of the firestore **
+### Structure of the firestore
 the root collection is users - <br/>
   Each document inside users represents one authenticated user <br/>
-  Fields inside a users document
-  1. email – string
-  2. lastLoginAt – timestamp
-  3. name – string
-  4. picture – string
-  5. provider – string
-  6. updatedAt – timestamp
-
+  Fields inside a users document <br/>
+| Fields  | Datatype |
+| :------ | :----: |
+| email | string|
+| lastLoginAt | timestamp| 
+| name| string |
+| picture | string|
+| provider | string | 
+| updatedAt| timestamp |
+Under each user document you also have a subcollection called stories 
+ Each document in stories belongs to that user only 
+ Fields inside each story document
+ 1. CreatedAt: timestamp
+ 2.imagestring (Base64
 5. # Code Styling and Comments
 6. # Code
 7. # Presentaton (pdf) + YouTube Video (must be unlisted not private) 
