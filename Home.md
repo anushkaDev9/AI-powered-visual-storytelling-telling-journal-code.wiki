@@ -4,10 +4,10 @@ Welcome to the AI-powered-visual-storytelling-telling-journal-code wiki!
 3. # Demonstration of Application working
 4. # Google Database
 ## part 1 
-**Chosen database** <br/>
+### **Chosen database** 
 Service: Firebase → Cloud Firestore <br/>
-**Structure of the firestore **
-* the root collection is users - <br/>
+### **Structure of the firestore **
+the root collection is users - <br/>
   Each document inside users represents one authenticated user <br/>
   Fields inside a users document
   1. email – string
