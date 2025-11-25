@@ -36,7 +36,8 @@ We implemented a full-stack fix to ensure all images are preserved throughout th
 ### Backend Updates
 
 * ai.js: Verified that the /save-entry endpoint accepts an array of files (images) and saves them all to Firestore.
-
+* db.js: Writes query to handle storing of users , storing of stories by users and deleting the story by user.
+* server.js : Handles the google authentication and stores them in firestore.  
 ## 4. Outcomes
 
 * "My Books": Now displays a collage of images for stories with multiple uploads.
