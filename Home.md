@@ -9,7 +9,7 @@ Service: Firebase → Cloud Firestore <br/>
 ### Structure of the firestore
 the root collection is users - <br/>
   Each document inside users represents one authenticated user <br/>
-  Fields inside a users document <br/>
+  Fields inside a users document: <br/>
 | Fields  | Datatype |
 | :------ | :----: |
 | email | string|
@@ -21,9 +21,13 @@ the root collection is users - <br/>
 <br/>
 Under each user document you also have a subcollection called stories 
  Each document in stories belongs to that user only 
- Fields inside each story document
- 1. CreatedAt: timestamp
- 2.imagestring (Base64
+ Fields inside each story document:
+| Fields  | Datatype |
+| :------ | :----: |
+| CreatedAt | timestamp |
+| image | string(Base4)| 
+| images| array<string>|
+| narrative | string|
 5. # Code Styling and Comments
 6. # Code
 7. # Presentaton (pdf) + YouTube Video (must be unlisted not private) 
