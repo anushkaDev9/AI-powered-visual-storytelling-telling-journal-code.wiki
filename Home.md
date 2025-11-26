@@ -141,10 +141,12 @@ Under each user document you also have a subcollection called stories<br/>
 }`
 
 5. # Code Styling and Comments
+
 ## Code Comments  in backend
 <img width="1224" height="837" alt="image" src="https://github.com/user-attachments/assets/8c3a2dea-6fac-4630-9e6a-2be46a689c3e" />
 <img width="1572" height="841" alt="image" src="https://github.com/user-attachments/assets/370f9383-5211-498e-a5c9-b31b441d6fbe" />
 <img width="1571" height="785" alt="image" src="https://github.com/user-attachments/assets/603f70ef-4b66-43b9-adcd-39517c6bbd4c" />
+ 
 ## Code Styling and Comments in frontend 
 <img width="1572" height="913" alt="image" src="https://github.com/user-attachments/assets/acdaad18-6616-4721-b47e-b9120d3c8a57" />
 <img width="1586" height="932" alt="image" src="https://github.com/user-attachments/assets/742f90ff-118d-460e-9cdb-13a14a139094" />
