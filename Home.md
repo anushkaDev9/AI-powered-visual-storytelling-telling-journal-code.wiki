@@ -19,8 +19,8 @@ the root collection is users - <br/>
 | provider | string | 
 | updatedAt| timestamp |
 <br/>
-Under each user document you also have a subcollection called stories 
- Each document in stories belongs to that user only 
+Under each user document you also have a subcollection called stories<br/> 
+ Each document in stories belongs to that user only <br/>
  Fields inside each story document:<br/>
 
 | Fields  | Datatype |
