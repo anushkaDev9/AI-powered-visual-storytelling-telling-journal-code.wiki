@@ -54,7 +54,7 @@ Viewer.js
 ### **Chosen database** 
 Service: Firebase → Cloud Firestore <br/>
 ### Structure of the firestore
-the root collection is users - <br/>
+the root collection is users <br/>
   Each document inside users represents one authenticated user <br/>
   Fields inside a users document: <br/>
 | Fields  | Datatype |
