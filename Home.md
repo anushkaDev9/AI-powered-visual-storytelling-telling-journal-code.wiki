@@ -47,8 +47,11 @@ Viewer.js
 **db.js** 
 * handles all queries including storing users, checking if a user exists, saving stories, retrieving them, and deleting them. <br/>
 # 3.Demonstration of Application working
-
-
+## Screenshot of user1
+## Screenshot of user 2 
+## Screenshots of the data stored in "Google Database"
+## Screenshots showing how the application uses the Google Vision API
+## Screenshots showing how the application uses the Google Gemini API
 # 4.Google Database
 ## part 1 
 ### **Chosen database** 
