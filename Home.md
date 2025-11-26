@@ -9,6 +9,7 @@ Screen shot showing history of commits and 5 screenshots taken over time showing
 ![alt](https://github.com/anushkaDev9/AI-powered-visual-storytelling-telling-journal-code/blob/main/images/commit2.PNG)
 ![alt](https://github.com/anushkaDev9/AI-powered-visual-storytelling-telling-journal-code/blob/main/images/commit4.PNG)
 ![alt](https://github.com/anushkaDev9/AI-powered-visual-storytelling-telling-journal-code/blob/main/images/commit5.PNG)
+
 4. # Google Database
 ## part 1 
 ### **Chosen database** 
