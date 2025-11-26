@@ -9,6 +9,20 @@ Screen shot showing history of commits and 5 screenshots taken over time showing
 ![alt](https://github.com/anushkaDev9/AI-powered-visual-storytelling-telling-journal-code/blob/main/images/commit2.PNG)
 ![alt](https://github.com/anushkaDev9/AI-powered-visual-storytelling-telling-journal-code/blob/main/images/commit4.PNG)
 ![alt](https://github.com/anushkaDev9/AI-powered-visual-storytelling-telling-journal-code/blob/main/images/commit5.PNG)
+## List each major code file and describe its function.
+**CreateEntry.js** <br/>
+* is responsible for creating new story entries within the app.<br/>
+* It provides users with two import options—Google Photos and Device Storage—allowing them to seamlessly upload images from their preferred source.<br/>
+* Once an image is selected, the file includes functionality to choose a tone and perspective for the narrative. <br/>
+
+**Compose.js**
+* handles the display of the generated response from the Gemini API.<br/>
+* It shows the narrative created from the user’s selected image, tone,  perspective  and no of lines.<br/>
+* it provides options to regenerate a new story or save the current story. <br/>
+
+**Books.js**
+* displays all the books saved by the user. <br/>
+* It acts as a personal library view, showing every story or entry the user has created and stored. <br/>
 
 4. # Google Database
 ## part 1 
