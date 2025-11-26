@@ -142,6 +142,21 @@ Under each user document you also have a subcollection called stories<br/>
 
 5. # Code Styling and Comments
 6. # Code
+### Frontend
+* Compose.js - https://github.com/anushkaDev9/AI-powered-visual-storytelling-telling-journal-code/blob/main/frontend/src/comp/Dashboard/Compose.js<br/>
+* CreateEntry.js -https://github.com/anushkaDev9/AI-powered-visual-storytelling-telling-journal-code/blob/main/frontend/src/comp/Dashboard/CreateEntry.js<br/>
+* MediaLibrary.js-https://github.com/anushkaDev9/AI-powered-visual-storytelling-telling-journal-code/blob/main/frontend/src/comp/Dashboard/MediaLibrary.js<br/>
+* Dashboard.js-https://github.com/anushkaDev9/AI-powered-visual-storytelling-telling-journal-code/blob/main/frontend/src/comp/Dashboard/Dashboard.js<br/>
+* Hero.js- https://github.com/anushkaDev9/AI-powered-visual-storytelling-telling-journal-code/blob/main/frontend/src/comp/Home.js/Hero.js<br/>
+* Works.js-https://github.com/anushkaDev9/AI-powered-visual-storytelling-telling-journal-code/blob/main/frontend/src/comp/Home.js/Works.js<br/>
+* Books.js-https://github.com/anushkaDev9/AI-powered-visual-storytelling-telling-journal-code/blob/main/frontend/src/comp/Books.js<br/>
+* Header.js-https://github.com/anushkaDev9/AI-powered-visual-storytelling-telling-journal-code/blob/main/frontend/src/comp/Header.js<br/>
+* Page.js-https://github.com/anushkaDev9/AI-powered-visual-storytelling-telling-journal-code/blob/main/frontend/src/comp/Page.js<br/>
+* PhotosPicker.js-https://github.com/anushkaDev9/AI-powered-visual-storytelling-telling-journal-code/blob/main/frontend/src/comp/PhotosPicker.js<br/>
+* SignInButton.js-https://github.com/anushkaDev9/AI-powered-visual-storytelling-telling-journal-code/blob/main/frontend/src/comp/SignInButton.js<br/>
+* Viewer.js-https://github.com/anushkaDev9/AI-powered-visual-storytelling-telling-journal-code/blob/main/frontend/src/comp/Viewer.js<br/>
+* App.js-https://github.com/anushkaDev9/AI-powered-visual-storytelling-telling-journal-code/blob/main/frontend/src/App.js<br/>
+
 7. # Presentaton (pdf) + YouTube Video (must be unlisted not private) 
 8. # Analytics+Logging
 
