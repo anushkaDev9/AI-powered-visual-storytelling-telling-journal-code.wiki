@@ -157,6 +157,11 @@ Under each user document you also have a subcollection called stories<br/>
 * Viewer.js-https://github.com/anushkaDev9/AI-powered-visual-storytelling-telling-journal-code/blob/main/frontend/src/comp/Viewer.js<br/>
 * App.js-https://github.com/anushkaDev9/AI-powered-visual-storytelling-telling-journal-code/blob/main/frontend/src/App.js<br/>
 
+### Backend
+* ai.js-https://github.com/anushkaDev9/AI-powered-visual-storytelling-telling-journal-code/blob/main/backend/server/ai.js<br/>
+* db.js-https://github.com/anushkaDev9/AI-powered-visual-storytelling-telling-journal-code/blob/main/backend/server/db.js<br/>
+* server.js-https://github.com/anushkaDev9/AI-powered-visual-storytelling-telling-journal-code/blob/main/backend/server/server.js<br/>
+
 7. # Presentaton (pdf) + YouTube Video (must be unlisted not private) 
 8. # Analytics+Logging
 
