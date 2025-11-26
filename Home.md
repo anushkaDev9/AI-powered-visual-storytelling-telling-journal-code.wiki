@@ -3,6 +3,8 @@ Welcome to the AI-powered-visual-storytelling-telling-journal-code wiki!
 2. # Description
 ## Screen shot showing history of commits
 3. # Demonstration of Application working
+
+![alt](https://github.com/anushkaDev9/AI-powered-visual-storytelling-telling-journal-code/blob/main/images/commit1.PNG)
 4. # Google Database
 ## part 1 
 ### **Chosen database** 
