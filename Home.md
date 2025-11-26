@@ -21,7 +21,7 @@ the root collection is users - <br/>
 <br/>
 Under each user document you also have a subcollection called stories 
  Each document in stories belongs to that user only 
- Fields inside each story document:
+ Fields inside each story document:<br/>
 | Fields  | Datatype |
 | :------ | :----: |
 | CreatedAt | timestamp |
