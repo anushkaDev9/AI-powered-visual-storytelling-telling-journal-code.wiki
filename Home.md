@@ -42,7 +42,7 @@ Viewer.js
 * The file first analyzes the uploaded image through Gemini’s vision model, then constructs a detailed prompt based on the user’s inputs. This prompt is sent to the Gemini API, which generates a full narrative or story.<br/>
 
 **db.js** 
-handles all queries including storing users, checking if a user exists, saving stories, retrieving them, and deleting them. <br/>
+* handles all queries including storing users, checking if a user exists, saving stories, retrieving them, and deleting them. <br/>
 3. # Demonstration of Application working
 
 
