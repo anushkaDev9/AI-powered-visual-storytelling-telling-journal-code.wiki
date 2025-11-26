@@ -1,6 +1,7 @@
 Welcome to the AI-powered-visual-storytelling-telling-journal-code wiki!
 1. # Intro
 2. # Description
+## Screen shot showing history of commits
 3. # Demonstration of Application working
 4. # Google Database
 ## part 1 
