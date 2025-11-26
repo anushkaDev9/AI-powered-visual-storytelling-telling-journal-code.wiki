@@ -1,6 +1,6 @@
 Welcome to the AI-powered-visual-storytelling-telling-journal-code wiki!
-1. # Intro
-2. # Description
+# 1.Intro
+# 2. Description
 ## Screen shot showing history of commits and 5 screenshots taken over time showing the changes in your Issue board as work was done on the project.
 ![alt](https://github.com/anushkaDev9/AI-powered-visual-storytelling-telling-journal-code/blob/main/images/commit1.PNG)
 ![alt](https://github.com/anushkaDev9/AI-powered-visual-storytelling-telling-journal-code/blob/main/images/commit3.PNG)
@@ -43,10 +43,10 @@ Viewer.js
 
 **db.js** 
 * handles all queries including storing users, checking if a user exists, saving stories, retrieving them, and deleting them. <br/>
-3. # Demonstration of Application working
+# 3.Demonstration of Application working
 
 
-4. # Google Database
+# 4.Google Database
 ## part 1 
 ### **Chosen database** 
 Service: Firebase → Cloud Firestore <br/>
@@ -140,7 +140,7 @@ Under each user document you also have a subcollection called stories<br/>
     .delete();
 }`
 
-5. # Code Styling and Comments
+# 5.Code Styling and Comments
 
 ## Code Comments  in backend
 <img width="1224" height="837" alt="image" src="https://github.com/user-attachments/assets/8c3a2dea-6fac-4630-9e6a-2be46a689c3e" />
@@ -156,7 +156,7 @@ Under each user document you also have a subcollection called stories<br/>
 <img width="1580" height="925" alt="image" src="https://github.com/user-attachments/assets/7500f397-50c9-4f8c-a384-b4866fc71c86" />
 <img width="1582" height="903" alt="image" src="https://github.com/user-attachments/assets/c5f8cd52-faf1-4ecc-8dea-c4ddf292ea46" />
 
-6. # Code
+# 6.Code
 ### Frontend
 * Compose.js - https://github.com/anushkaDev9/AI-powered-visual-storytelling-telling-journal-code/blob/main/frontend/src/comp/Dashboard/Compose.js<br/>
 * CreateEntry.js -https://github.com/anushkaDev9/AI-powered-visual-storytelling-telling-journal-code/blob/main/frontend/src/comp/Dashboard/CreateEntry.js<br/>
@@ -177,6 +177,6 @@ Under each user document you also have a subcollection called stories<br/>
 * db.js-https://github.com/anushkaDev9/AI-powered-visual-storytelling-telling-journal-code/blob/main/backend/server/db.js<br/>
 * server.js-https://github.com/anushkaDev9/AI-powered-visual-storytelling-telling-journal-code/blob/main/backend/server/server.js<br/>
 
-7. # Presentaton (pdf) + YouTube Video (must be unlisted not private) 
-8. # Analytics+Logging
+# 7.Presentation (pdf) + YouTube Video (must be unlisted not private) 
+# 8.Analytics+Logging
 
