@@ -1,9 +1,7 @@
 Welcome to the AI-powered-visual-storytelling-telling-journal-code wiki!
 1. # Intro
 2. # Description
-## Screen shot showing history of commits
-3. # Demonstration of Application working
-Screen shot showing history of commits and 5 screenshots taken over time showing the changes in your Issue board as work was done on the project.
+## Screen shot showing history of commits and 5 screenshots taken over time showing the changes in your Issue board as work was done on the project.
 ![alt](https://github.com/anushkaDev9/AI-powered-visual-storytelling-telling-journal-code/blob/main/images/commit1.PNG)
 ![alt](https://github.com/anushkaDev9/AI-powered-visual-storytelling-telling-journal-code/blob/main/images/commit3.PNG)
 ![alt](https://github.com/anushkaDev9/AI-powered-visual-storytelling-telling-journal-code/blob/main/images/commit2.PNG)
@@ -23,6 +21,30 @@ Screen shot showing history of commits and 5 screenshots taken over time showing
 **Books.js**
 * displays all the books saved by the user. <br/>
 * It acts as a personal library view, showing every story or entry the user has created and stored. <br/>
+
+Viewer.js
+* is responsible for displaying an individual book in full detail.<br/>
+* It provides users with options to regenerate a new version of the story, delete the book, or share it.<br/>
+
+**SignInButton.js**
+* provides the full authentication interface for the app.<br/>
+* It includes both Sign Up and Login forms, allowing users to quickly create an account or access an existing one. <br/>
+* The file also integrates Google and Pinterest authentication.<br/>
+
+**server.js**
+* It manages all primary API routes, handling authentication, user onboarding, and media import operations.<br/>
+* The file includes a full Google Authentication flow, allowing users to sign in or sign up using their Google accounts.<br/>
+* For users signing up manually, server.js also exposes routes to receive form data, validate it, and store new user information securely in the backend database.<br/>
+* In addition, server.js handles integration with Google Photos, providing routes that let users import images directly from their Google Photos library.<br/>
+
+**ai.js**
+* It exposes a route that receives data from the user—such as the selected image, tone, and perspective—and processes it using Gemini Vision AI.<br/>
+* The file first analyzes the uploaded image through Gemini’s vision model, then constructs a detailed prompt based on the user’s inputs. This prompt is sent to the Gemini API, which generates a full narrative or story.<br/>
+
+**db.js** 
+handles all queries including storing users, checking if a user exists, saving stories, retrieving them, and deleting them. <br/>
+3. # Demonstration of Application working
+
 
 4. # Google Database
 ## part 1 
