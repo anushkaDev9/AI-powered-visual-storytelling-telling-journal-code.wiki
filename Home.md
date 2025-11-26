@@ -23,13 +23,79 @@ Under each user document you also have a subcollection called stories
  Each document in stories belongs to that user only 
  Fields inside each story document:<br/>
 
-
 | Fields  | Datatype |
 | :------ | :----: |
 | CreatedAt | timestamp |
 | image | string(Base4)| 
 | images| array<string>|
 | narrative | string|
+
+## Part 2: Specify Querries 
+### Query to create a firestore 
+`export const db = new Firestore({
+  projectId: serviceAccount.project_id,
+  credentials: {
+    client_email: serviceAccount.client_email,
+    private_key: serviceAccount.private_key,
+  },
+});`
+
+### Query to store users in firestore
+`export async function upsertUser(sub, data) {
+  await db.collection("users").doc(sub).set(
+    {
+      ...data,
+      provider: "google",
+      lastLoginAt: new Date(),
+      updatedAt: new Date(),
+    },
+    { merge: true }
+  );
+}`
+### Query to check if user exists in firestore
+`export async function userExistsByEmail(email) {
+  const snap = await db
+    .collection("users")
+    .where("email", "==", email)
+    .limit(1)
+    .get();
+  return !snap.empty;
+}`
+### Query to save the story of user in firestore
+`export async function saveStoryEntry(userId, data) {
+  await db
+    .collection("users")
+    .doc(userId)
+    .collection("stories")
+    .add({
+      ...data,
+      createdAt: new Date(),
+    });
+}`
+### Query to get user stories from firestore 
+`export async function getUserStories(userId) {
+  const snap = await db
+    .collection("users")
+    .doc(userId)
+    .collection("stories")
+    .orderBy("createdAt", "desc")
+    .get();
+  return snap.docs.map((d) => ({
+    id: d.id,
+    ...d.data(),
+    createdAt: d.data().createdAt?.toDate?.() ?? null,
+  }));
+}`
+### Query to delete story from firestore 
+`export async function deleteStoryEntry(userId, storyId) {
+  await db
+    .collection("users")
+    .doc(userId)
+    .collection("stories")
+    .doc(storyId)
+    .delete();
+}`
+
 5. # Code Styling and Comments
 6. # Code
 7. # Presentaton (pdf) + YouTube Video (must be unlisted not private) 
