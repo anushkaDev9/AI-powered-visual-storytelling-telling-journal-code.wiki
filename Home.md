@@ -31,7 +31,7 @@ Under each user document you also have a subcollection called stories<br/>
 | narrative | string|
 
 ## Part 2: Specify Querries 
-### Query to create a firestore 
+* ### Query to create a firestore 
 `export const db = new Firestore({
   projectId: serviceAccount.project_id,
   credentials: {
@@ -40,7 +40,7 @@ Under each user document you also have a subcollection called stories<br/>
   },
 });`
 
-### Query to store users in firestore
+* ### Query to store users in firestore
 `export async function upsertUser(sub, data) {
   await db.collection("users").doc(sub).set(
     {
@@ -52,7 +52,7 @@ Under each user document you also have a subcollection called stories<br/>
     { merge: true }
   );
 }`
-### Query to check if user exists in firestore
+* ### Query to check if user exists in firestore
 `export async function userExistsByEmail(email) {
   const snap = await db
     .collection("users")
@@ -61,7 +61,7 @@ Under each user document you also have a subcollection called stories<br/>
     .get();
   return !snap.empty;
 }`
-### Query to save the story of user in firestore
+* ### Query to save the story of user in firestore
 `export async function saveStoryEntry(userId, data) {
   await db
     .collection("users")
@@ -72,7 +72,7 @@ Under each user document you also have a subcollection called stories<br/>
       createdAt: new Date(),
     });
 }`
-### Query to get user stories from firestore 
+* ### Query to get user stories from firestore 
 `export async function getUserStories(userId) {
   const snap = await db
     .collection("users")
@@ -86,7 +86,7 @@ Under each user document you also have a subcollection called stories<br/>
     createdAt: d.data().createdAt?.toDate?.() ?? null,
   }));
 }`
-### Query to delete story from firestore 
+* ### Query to delete story from firestore 
 `export async function deleteStoryEntry(userId, storyId) {
   await db
     .collection("users")
