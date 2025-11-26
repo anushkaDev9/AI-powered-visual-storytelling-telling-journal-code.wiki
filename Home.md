@@ -1,5 +1,8 @@
 Welcome to the AI-powered-visual-storytelling-telling-journal-code wiki!
 # 1.Intro
+## Name your Application
+**AI powered visual storytelling telling journal**
+## URL of deployed application
 # 2. Description
 ## Screen shot showing history of commits and 5 screenshots taken over time showing the changes in your Issue board as work was done on the project.
 ![alt](https://github.com/anushkaDev9/AI-powered-visual-storytelling-telling-journal-code/blob/main/images/commit1.PNG)
