@@ -1,7 +1,7 @@
 ## Issue: Multiple Images Not Saving/Displaying
 
 ## 1. The Issue: 
-Users were able to upload multiple images in the "Create Entry" page, and the AI narrative was generated based on all of them. However, when the story was saved and later viewed in "My Books", only one image was displayed.
+Users were not able to upload multiple images in the "Create Entry" page, and the AI narrative was generated based on all of them. However, when the story was saved and later viewed in "My Books", only one image was displayed.
 
 
 ## 2. Root Cause Analysis: 
