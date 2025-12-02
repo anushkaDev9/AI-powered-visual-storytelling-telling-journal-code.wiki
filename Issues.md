@@ -1,4 +1,4 @@
-## Issue: Multiple Images Not Saving/Displaying
+## Issue 1: Multiple Images Not Saving/Displaying
 
 ## 1. The Issue: 
 Users were not able to upload multiple images in the "Create Entry" page, and the AI narrative was generated based on all of them. However, when the story was saved and later viewed in "My Books", only one image was displayed.
@@ -43,3 +43,6 @@ We implemented a full-stack fix to ensure all images are preserved throughout th
 * "My Books": Now displays a collage of images for stories with multiple uploads.
 * "Viewer": Now displays a grid of all images associated with the story.
 * Data Integrity: All user-uploaded images are correctly persisted in the database
+
+### Issue 2: 
+[Google Photos Integration Issue (PDF)](https://github.com/anushkaDev9/AI-powered-visual-storytelling-telling-journal-code/blob/main/Google%20Photos%20integration%20Issue.pdf)
